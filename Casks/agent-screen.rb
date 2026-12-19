@@ -1,6 +1,6 @@
 cask "agent-screen" do
-  version "0.1.57"
-  sha256 "691fa185db11399ac4f0def283fd98d8a387991a08baee0e70e2e76cd78d1d13"
+  version "0.1.58"
+  sha256 "208f2c8f5914abde4ada0d4411782493ad34a0b5d548805293c43dff87c1a68c"
 
   url "https://github.com/fanzzzd/agent-screen/releases/download/v#{version}/AgentScreen-#{version}.dmg"
   name "Agent Screen"
